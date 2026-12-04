@@ -487,7 +487,7 @@ func TestBankAccounts_CreateRtp(t *testing.T) {
 					"postal_code":"22599"
 				}`),
 				Out: json.RawMessage(`{
-					"id":"ba_JW5ZtlKMlgS1",
+					"id":"ba_000000000000",
 					"type":"rtp",
 					"name":"John Doe RTP",
 					"beneficiary_name":"John Doe",
@@ -524,7 +524,7 @@ func TestBankAccounts_CreateRtp(t *testing.T) {
 		PostalCode:            "22599",
 	})
 	require.NoError(t, err)
-	require.Equal(t, "ba_JW5ZtlKMlgS1", account.ID)
+	require.Equal(t, "ba_000000000000", account.ID)
 }
 
 func TestBankAccounts_Get(t *testing.T) {
