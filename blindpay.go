@@ -26,7 +26,7 @@ import (
 )
 
 // Version is the current version of the SDK.
-const Version = "1.23.0"
+const Version = "1.23.1"
 
 // Client is the main BlindPay client. It is immutable after New and safe
 // for concurrent use by multiple goroutines.
